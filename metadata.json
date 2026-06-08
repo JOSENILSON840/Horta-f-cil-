@@ -1,0 +1,10 @@
+{
+  "name": "Controle de Horta",
+  "description": "Aplicativo fácil de usar para controle de horta, canteiros por m², cálculo de densidade de plantas, controle de manejos de agroquímicos e adubos, registro de funcionários diaristas e captura de fotos.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,260 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom Scrollbar Styles */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 9999px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* Agricultural Grid Background Pattern */
+.bg-grid-agricultural {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(16, 185, 129, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 185, 129, 0.02) 1px, transparent 1px);
+}
+
+/* Elegant radial gradients */
+.bg-radial-soft-green {
+  background-image: radial-gradient(circle at top right, rgba(16, 185, 129, 0.08) 0%, transparent 60%);
+}
+
+.bg-radial-soft-yellow {
+  background-image: radial-gradient(circle at bottom left, rgba(234, 179, 8, 0.04) 0%, transparent 60%);
+}
+
+/* Animated Border Glow */
+@keyframes borderGlow {
+  0%, 100% {
+    border-color: rgba(16, 185, 129, 0.2);
+  }
+  50% {
+    border-color: rgba(234, 179, 8, 0.4);
+  }
+}
+
+.animate-glow {
+  animation: borderGlow 6s infinite;
+}
+
+/* Premium Range Input custom look */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #262626; /* neutral-800 */
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #10b981; /* emerald-500 */
+  cursor: pointer;
+  border: 2px solid #000;
+  transition: transform 0.1s ease, background-color 0.1s ease;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+  background: #34d399; /* emerald-400 */
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #10b981;
+  cursor: pointer;
+  border: 2px solid #000;
+  transition: transform 0.1s ease, background-color 0.1s ease;
+}
+
+input[type="range"]::-moz-range-thumb:hover {
+  transform: scale(1.2);
+  background: #34d399;
+}
+
+/* ==========================================================================
+   LIGHT MODE OVERRIDES (Visão Clara)
+   Surgicamente aplicados ao contêiner .light para preservar o visual escuro
+   original por padrão e permitir compatibilidade completa com as classes Tailwind.
+   ========================================================================== */
+
+.light, 
+.light .min-h-screen {
+  background-color: #f3f6f3 !important;
+  color: #1a281c !important;
+  background-image: 
+    linear-gradient(to right, rgba(16, 185, 129, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 185, 129, 0.04) 1px, transparent 1px) !important;
+}
+
+/* Backgrounds - Escuro p/ Claro */
+.light .bg-neutral-950,
+.light .bg-neutral-955 {
+  background-color: #ebefe9 !important;
+  border-color: #cbd8ce !important;
+}
+
+.light .bg-neutral-900,
+.light .bg-neutral-905,
+.light .bg-neutral-900\/70,
+.light .bg-neutral-905\/90 {
+  background-color: #ffffff !important;
+}
+
+.light .bg-neutral-800,
+.light .bg-neutral-850 {
+  background-color: #e2eadf !important;
+  border-color: #cbd8ce !important;
+}
+
+.light header {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  border-color: #d1dbd2 !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Tab buttons in navigation */
+.light .bg-neutral-900\/70 {
+  background-color: #f7faf7 !important;
+  border-color: #cbd8ce !important;
+}
+
+/* Hover overrides */
+.light .hover\:bg-neutral-800:hover,
+.light .hover\:bg-neutral-850:hover,
+.light .hover\:bg-neutral-900:hover,
+.light .hover\:bg-neutral-700:hover {
+  background-color: #d7e0d5 !important;
+}
+
+.light .hover\:bg-neutral-850\/30:hover {
+  background-color: rgba(16, 185, 129, 0.08) !important;
+}
+
+/* Input, Textarea e Select overrides */
+.light input,
+.light select,
+.light textarea {
+  background-color: #ffffff !important;
+  color: #121e14 !important;
+  border-color: #b7cbbd !important;
+}
+
+.light input:focus,
+.light select:focus,
+.light textarea:focus {
+  border-color: #10b981 !important;
+  outline: 2px solid rgba(16, 185, 129, 0.15) !important;
+}
+
+.light input::placeholder,
+.light textarea::placeholder {
+  color: #7d9081 !important;
+}
+
+/* Corrigir opções de select no safari/chrome */
+.light select option {
+  background-color: #ffffff !important;
+  color: #121e14 !important;
+}
+
+/* Borders */
+.light .border-neutral-800,
+.light .border-neutral-850,
+.light .border-neutral-855\/65,
+.light .border-neutral-750,
+.light .border-neutral-700,
+.light .border-neutral-800\/85,
+.light .border-neutral-800\/80 {
+  border-color: #cbd8ce !important;
+}
+
+/* Text Colors */
+.light .text-white,
+.light .text-neutral-100 {
+  color: #142116 !important;
+}
+
+.light .text-neutral-300,
+.light .text-neutral-305,
+.light .text-neutral-350 {
+  color: #314434 !important;
+}
+
+.light .text-neutral-400,
+.light .text-neutral-450,
+.light .text-neutral-455,
+.light .text-neutral-500,
+.light .text-neutral-505,
+.light .text-neutral-510 {
+  color: #4e6353 !important;
+}
+
+/* Exceção especial: Moldura realista de celular WhatsApp no Painel deve permanecer em Dark Mode escuro nativo */
+.light .bg-\[\#0b141a\],
+.light .bg-\[\#0b141a\] .bg-neutral-950,
+.light .bg-\[\#0b141a\] .bg-[#005c4b],
+.light .bg-\[\#0b141a\] .border-neutral-850,
+.light .bg-\[\#0b141a\] .border-neutral-800,
+.light .bg-\[\#0b141a\] input,
+.light .bg-\[\#0b141a\] select,
+.light .bg-\[\#0b141a\] textarea,
+.light .bg-\[\#0b141a\] span,
+.light .bg-\[\#0b141a\] h4 {
+  background-color: #0b141a !important;
+  color: #ffffff !important;
+}
+
+.light .bg-\[\#0b141a\] .bg-\[\#005c4b\] {
+  background-color: #005c4b !important;
+}
+
+.light .bg-\[\#0b141a\] .border-neutral-850 {
+  border-color: #262626 !important;
+}
+
+.light .bg-\[\#0b141a\] h4 {
+  color: #ffffff !important;
+}
+
+.light .bg-\[\#0b141a\] span.text-emerald-400 {
+  color: #34d399 !important;
+}
+
+/* Footer do rodapé */
+.light footer {
+  background-color: #ffffff !important;
+  border-color: #cbd8ce !important;
+  color: #4e6353 !important;
+}
+
+.light footer .text-neutral-200 {
+  color: #142116 !important;
+}
